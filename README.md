@@ -1,7 +1,32 @@
 # Sobel-design
 Github Repository for Sobel Filter design implementation on FPGA\
 Author : Aaron Funes\
-Last revision : 11/25/26
+Last revision : 12/14/26
+
+## Project Overview
+    Sobel Filter is an image processing techinque to perform edge detection. This application is performed on Zybo Z7-20 development board
+
+## System Architecture
+    Hardware platform module to run on Zybo Z7 device. Hardware IP block module placed in FPGA fabric generated through Vivado IP Generator. IP block contains System verilog code for Sobel Filter algorithm.
+
+## Interfaces and Peripherals Used
+    - Sobel AXI IP Module
+    - AXI SmartConnect
+    - Zynq Processing System
+    - MicroSD Card
+
+## Verification and Testing
+Self-Checking Randomized Input Testbench
+![Sobel Simulation](/results/sobel_simulation.png)
+
+## Results
+Original Image
+![Original Image](/results/eye_bw.bmp)
+Filtered Image
+![Sobel Simulation](/results/sobel.BMP)
+
+
+## Directory Structure
 
 - documents  
     Graduate Project Paper
