@@ -35,6 +35,11 @@ Filtered Image
     Graduate Project Paper
     - Edge Detection in FPGA Sobel Filter Design.docx
     - Edge Detection in FPGA Sobel Filter Design.pdf
+    
+    Powerpoint Slide Decks
+    - ece_528_proj.pptx
+    - ece_528_proj.pptx
+    
 - hdl\
     SystemVerilog Design and Testbench files for Sobel Filter
     - sobel.sv : Top-level Sobel module
